@@ -1,0 +1,184 @@
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+}
+.breadcrumb-link { color: var(--text-muted); transition: var(--transition); }
+.breadcrumb-link:hover { color: var(--accent-2); }
+.breadcrumb-sep { color: var(--text-muted); }
+.breadcrumb-current { color: var(--text-primary); font-weight: 500; }
+
+/* Hero banner */
+.anime-hero {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  margin-bottom: 2rem;
+  padding: 2.5rem;
+  border: 1px solid var(--border);
+}
+.anime-hero-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  filter: blur(40px);
+  transform: scale(1.2);
+  z-index: 0;
+}
+.anime-hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* Poster */
+.anime-poster-large {
+  width: 160px;
+  height: 220px;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-float);
+}
+.poster-id {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.7);
+  text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+}
+
+/* Info panel */
+.anime-info {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.anime-type-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.anime-episodes {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.anime-name {
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+.anime-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.rating-number {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+.genre-link {
+  cursor: pointer;
+  transition: var(--transition);
+}
+.genre-link:hover {
+  background: rgba(124,58,237,0.3);
+  color: #fff;
+}
+.anime-members {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Feedback */
+.feedback-section {
+  margin-bottom: 2rem;
+}
+.rating-panel {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+}
+.rating-label {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.rating-panel select {
+  min-width: 150px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  padding: 0.65rem 0.75rem;
+}
+.rating-status {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+.rating-status.success { color: #34d399; }
+.rating-status.error { color: #fb7185; }
+
+/* Synopsis */
+.synopsis-section,
+.details-section {
+  margin-bottom: 2rem;
+}
+.section-subtitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--text-secondary);
+}
+.synopsis-text {
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-md);
+}
+.synopsis-text p {
+  font-size: 0.92rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+/* Details */
+.details-grid {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  padding: 0;
+}
+.detail-row {
+  display: flex;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  gap: 1rem;
+}
+.detail-row:last-child { border-bottom: none; }
+.detail-key {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  width: 100px;
+  flex-shrink: 0;
+}
+.detail-val {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}

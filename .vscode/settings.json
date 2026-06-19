@@ -1,0 +1,12 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^python -c \"\nfrom src\\.content_model import ContentModel\nfrom src import config\n\ncontent = ContentModel\\(\\)\ncontent\\.load_state\\(config\\.TEXT_EMBEDDINGS_PATH\\)\n\nprint\\('After load_state\\(\\):'\\)\nprint\\(f'  - full_idx type: \\{type\\(content\\.full_idx\\)\\}'\\)\nprint\\(f'  - full_idx exists: \\{content\\.full_idx is not None\\}'\\)\nprint\\(f'  - Sample full_idx items: \\{list\\(content\\.full_idx\\.items\\(\\)\\)\\[:3\\]\\}'\\)\nprint\\(f'  - aid_to_cand_pos type: \\{type\\(content\\.aid_to_cand_pos\\)\\}'\\)\nprint\\(f'  - aid_to_cand_pos exists: \\{content\\.aid_to_cand_pos is not None\\}'\\)\n\"\n$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^python -c \"\nimport numpy as np\nfrom src\\.content_model import ContentModel\nfrom src import config\n\n# Test: load model\ncontent = ContentModel\\(\\)\ncontent\\.load_state\\(config\\.TEXT_EMBEDDINGS_PATH\\)\n\n# Simulate cold-start: user picks anime IDs \\[5114, 32281, 28977\\]\nanime_ids = \\[5114, 32281, 28977\\]\nratings = \\[10\\.0, 10\\.0, 10\\.0\\]\n\n# Check: are these in full_idx\\?\nfor aid in anime_ids:\n    in_full = aid in content\\.full_idx\n    print\\(f'Anime \\{aid\\}: in full_idx = \\{in_full\\}'\\)\n\nprint\\(\\)\n# Now test get_content_scores\ntry:\n    scores = content\\.get_content_scores\\(np\\.array\\(anime_ids\\), np\\.array\\(ratings\\)\\)\n    print\\(f'get_content_scores\\(\\) returned: shape=\\{scores\\.shape\\}, dtype=\\{scores\\.dtype\\}'\\)\n    print\\(f'Sample scores: \\{scores\\[:5\\]\\}'\\)\nexcept Exception as e:\n    print\\(f'ERROR: \\{e\\}'\\)\n\"\n$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

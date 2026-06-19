@@ -1,0 +1,15 @@
+# API/runtime dependencies for running the serialized FastAPI service and tests.
+# This profile is useful on Python 3.12 where scikit-surprise is not required
+# unless you retrain the SVD model.
+fastapi>=0.104.1
+uvicorn>=0.24.0
+pydantic>=2.4.2
+httpx==0.25.0
+pytest==7.4.3
+
+# Data processing
+pandas>=2.0.3
+numpy>=1.24.3
+scikit-learn>=1.3.1
+scipy>=1.11.31
+scikit-learn==1.8.0

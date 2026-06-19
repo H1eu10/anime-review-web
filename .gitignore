@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+
+# Model & Data (Quan trọng nhất)
+*.gguf
+*.bin
+*.pkl
+*.joblib
+*.npy
+*.csv
+*.parquet
+*.json  # (Nếu dataset của bạn là json lớn)
+data/
+models/
+
+# Node / React
+node_modules/
+build/
+dist/
